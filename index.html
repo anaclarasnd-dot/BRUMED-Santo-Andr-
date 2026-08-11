@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BRUMED Santo André</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --card-hover: #26364d;
+            --text-color: #ffffff;
+            --accent-color: #10b981;
+            --border-color: #334155;
+            --secondary-text: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            min-height: 100%;
+        }
+
+        body {
+            background: var(--bg-color);
+            color: var(--text-color);
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 30px 20px;
+
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 530px;
+            text-align: center;
+            border: none;
+            outline: none;
+        }
+
+        /* LOGO */
+
+        .logo-container {
+            width: 140px;
+            height: 140px;
+
+            margin: 0 auto 18px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: transparent;
+            border: none;
+            outline: none;
+            box-shadow: none;
+        }
+
+        .profile-img {
+            width: 140px;
+            height: 140px;
+
+            object-fit: contain;
+
+            display: block;
+
+            background: transparent;
+
+            border: none;
+            outline: none;
+            box-shadow: none;
+
+            padding: 0;
+            margin: 0;
+
+            border-radius: 30px;
+        }
+
+        /* NOME */
+
+        h1 {
+            font-size: 1.6rem;
+            font-weight: 700;
+
+            margin: 0 0 7px;
+
+            letter-spacing: 0.3px;
+        }
+
+        .bio {
+            font-size: 0.95rem;
+            color: var(--secondary-text);
+
+            margin: 0 0 30px;
+        }
+
+        /* BOTÕES */
+
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+
+            width: 100%;
+
+            border: none;
+            outline: none;
+        }
+
+        .link-card {
+            width: 100%;
+            min-height: 68px;
+
+            background: var(--card-bg);
+            color: var(--text-color);
+
+            text-decoration: none;
+
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            position: relative;
+
+            padding: 16px 55px;
+
+            font-size: 1rem;
+            font-weight: 600;
+
+            transition: all 0.25s ease;
+
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        .link-card i {
+            position: absolute;
+            left: 22px;
+
+            font-size: 1.35rem;
+
+            color: var(--accent-color);
+        }
+
+        .link-card:hover {
+            background: var(--card-hover);
+
+            border-color: var(--accent-color);
+
+            transform: translateY(-2px);
+
+            box-shadow: 0 6px 18px rgba(16, 185, 129, 0.18);
+        }
+
+        /* RODAPÉ */
+
+        footer {
+            margin-top: 38px;
+
+            font-size: 0.78rem;
+
+            color: #64748b;
+
+            border: none;
+            outline: none;
+        }
+
+        /* CELULAR */
+
+        @media (max-width: 480px) {
+
+            body {
+                padding: 25px 16px;
+            }
+
+            .container {
+                max-width: 100%;
+            }
+
+            .logo-container,
+            .profile-img {
+                width: 115px;
+                height: 115px;
+            }
+
+            h1 {
+                font-size: 1.4rem;
+            }
+
+            .link-card {
+                min-height: 64px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- LOGO -->
+
+        <div class="logo-container">
+            <img
+                src="logo.jpg"
+                alt="Logo BRUMED Santo André"
+                class="profile-img"
+            >
+        </div>
+
+        <!-- NOME DA EMPRESA -->
+
+        <h1>BRUMED Santo André</h1>
+
+        <p class="bio">
+            Medicina e Segurança do Trabalho
+        </p>
+
+        <!-- LINKS -->
+
+        <div class="links-container">
+
+            <!-- AGENDAMENTO -->
+
+            <a
+                href="https://wa.me/5511991319546"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-card"
+            >
+                <i class="fa-solid fa-calendar-check"></i>
+                <span>Faça seu agendamento</span>
+            </a>
+
+
+            <!-- CONSULTOR -->
+
+            <a
+                href="https://wa.me/5511991319546"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-card"
+            >
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Fale com o consultor</span>
+            </a>
+
+
+            <!-- INSTAGRAM -->
+
+            <a
+                href="https://www.instagram.com/brumed.santoandre/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-card"
+            >
+                <i class="fa-brands fa-instagram"></i>
+                <span>Instagram</span>
+            </a>
+
+
+            <!-- APRESENTAÇÃO -->
+
+            <a
+                href="Apresentacao_Comercial_BRUMED_QuemSomos(1).pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link-card"
+            >
+                <i class="fa-solid fa-file-pdf"></i>
+                <span>Conheça a BRUMED</span>
+            </a>
+
+        </div>
+
+
+        <!-- RODAPÉ -->
+
+        <footer>
+            © BRUMED Santo André - Todos os direitos reservados
+        </footer>
+
+    </div>
+
+</body>
+</html>
+
